@@ -1,75 +1,50 @@
 # Wenthill
 
-**Wenthill** is a 2D platforming tower defense game in which players protect vulnerable towns from waves of invading enemies.
+**Wenthill** is a 2D platforming tower defense game in which players protect vulnerable towns from waves of invading enemies. Build defenses, move around the battlefield, and fight alongside your towers to keep each settlement standing. It is being built in Unity 6.6 with co-op multiplayer for up to 4 players on Steam.
 
-Build defenses, navigate the battlefield, and fight alongside your towers to keep each settlement standing.
+## About the game
 
-## About the Game
+Wenthill combines the movement and combat of a 2D platformer with the planning of a tower defense game. During each encounter, the player must:
 
-Wenthill combines the movement and combat of a 2D platformer with the planning and resource management of a tower defense game.
+- Move around a side-scrolling battlefield.
+- Build defensive towers.
+- Fight enemies directly with a sword slash and a throwable hat.
+- Protect the main tower, the heart of the town, from waves of enemies.
 
-During each encounter, the player must:
+## What's in the game today
 
-- Explore a side-scrolling battlefield.
-- Build and upgrade defensive structures.
-- Fight enemies directly.
-- Manage limited resources.
-- Respond to increasingly dangerous invasion waves.
-- Protect the town and its inhabitants.
+| Area | Status | Page |
+| --- | --- | --- |
+| Movement: run, jump, half jump, dash, slide, one-way platforms | Done | [Player Controls](Player-Controls), [Gameplay Systems](Gameplay-Systems) |
+| Combat: slash attack and bouncing hat throw, knockback, hit flashes | Done | [Gameplay Systems](Gameplay-Systems) |
+| Player and tower health, low health warning, game over, restart | Done | [Gameplay Systems](Gameplay-Systems) |
+| Enemies: Wasp and Ghost | Done | [Enemies](Enemies) |
+| Waves and levels 1 to 5 | Done (no win screen yet) | [Levels and Waves](Levels-and-Waves) |
+| Tower building from the shop | Done (towers are free, no attacks yet) | [Towers](Towers) |
+| Co-op multiplayer (local, Unity Relay, Steam) | Done on the `multiplayer-stage7` branch | [Multiplayer](Multiplayer) |
+| Gold, tower upgrades, more towns | Planned | [Development Roadmap](Development-Roadmap) |
 
-Victory requires both careful preparation and skillful movement.
+## Wiki navigation
 
-## Core Features
+**Playing**
+- [Getting Started](Getting-Started)
+- [Player Controls](Player-Controls)
+- [Gameplay Systems](Gameplay-Systems)
+- [Towers](Towers)
+- [Enemies](Enemies)
+- [Levels and Waves](Levels-and-Waves)
 
-### Platforming
+**Development**
+- [Architecture](Architecture)
+- [Multiplayer](Multiplayer)
+- [Branches](Branches)
+- [Development Roadmap](Development-Roadmap)
+- [Issue Guidelines](Issue-Guidelines)
 
-Run, jump, and move throughout the battlefield to reach construction points, collect resources, and engage enemies.
+## Project status
 
-### Tower Defense
-
-Place defensive structures in strategic locations to control enemy movement and protect important objectives.
-
-### Active Combat
-
-Fight alongside your defenses instead of watching from the sidelines. Player actions can reinforce weak positions and respond to threats that towers cannot handle alone.
-
-### Enemy Waves
-
-Invading forces arrive in waves with different strengths, behaviors, and abilities. Later waves require stronger defenses and new strategies.
-
-## Current Development Areas
-
-- Player movement
-- Jump controls
-- Combat mechanics
-- Enemy behavior
-- Wave management
-- Level design
-- User interface
-- Audio and visual feedback
-
-## Future Development Areas
-
-- Tower placement
-- Tower upgrades
-- Resources and currency
-- Town objectives
-
-## Wiki Navigation
-
-- [[Getting Started](app://-/Getting-Started)](Getting-Started)
-- [[Player Controls](app://-/Player-Controls)](Player-Controls)
-- [[Gameplay Systems](app://-/Gameplay-Systems)](Gameplay-Systems)
-- [[Towers](app://-/Towers)](Towers)
-- [[Enemies](app://-/Enemies)](Enemies)
-- [[Levels and Towns](app://-/Levels-and-Towns)](Levels-and-Towns)
-- [[Development Roadmap](app://-/Development-Roadmap)](Development-Roadmap)
-- [[Issue Guidelines](app://-/Issue-Guidelines)](Issue-Guidelines)
-
-## Project Status
-
-Wenthill is currently in development. Gameplay systems, terminology, and documentation may change as the project evolves.
+Wenthill is in active development as an independent study project. The newest gameplay lives on the `dev` branch, and co-op multiplayer lives on `multiplayer-stage7`, which is built on top of `dev`. `main` still only has the initial Unity setup. See [Branches](Branches) for details. Gameplay systems, numbers, and terminology on this wiki may change as the project evolves.
 
 ## Contributing
 
-Use the project’s issue tracker to report bugs, suggest features, and document development tasks.
+Use the project's issue tracker to report bugs, suggest features, and track development tasks. See [Issue Guidelines](Issue-Guidelines) for the format.
