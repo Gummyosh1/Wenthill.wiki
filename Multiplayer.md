@@ -1,6 +1,6 @@
 # Multiplayer
 
-Co-op for **up to 4 players** (tested with 2). All of it lives on the **`multiplayer-stage7`** branch, which is built on top of `dev` and not merged yet. It was built in eight stages, each a commit on that branch.
+Co-op for **up to 4 players** (tested with 2). It was built on the **`multiplayer-stage7`** branch in eight stages, each a commit on that branch, and has been merged into **`dev`** (PR #36). The two branches currently hold the same code.
 
 ## Design decisions
 

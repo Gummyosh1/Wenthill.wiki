@@ -14,7 +14,7 @@ Both enemies share the same health, damage, and chase logic. Their prefabs are i
 **Targeting**
 
 - By default an enemy walks toward the **nearest tower** (anything tagged `Tower`).
-- If a player comes within **4 units**, it chases the player instead. When the player gets away it goes back to the nearest tower. On `multiplayer-stage7` it chases the nearest living player.
+- If a player comes within **4 units**, it chases the player instead. When the player gets away it goes back to the nearest tower. In co-op it chases the nearest living player.
 
 **Jumping**
 

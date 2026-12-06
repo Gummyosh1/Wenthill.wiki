@@ -3,8 +3,8 @@
 | Branch | What it holds |
 | --- | --- |
 | `main` | Initial Unity setup only. Not yet updated with gameplay. |
-| `dev` | **Latest single-player game.** Everything from the feature branches below, plus the hat rework, camera follow, hit flashes, and game over / restart (last commit `560f64c`, Dec 2026). |
-| `multiplayer-stage7` | **`dev` plus co-op multiplayer**, stages 0 to 7 (last commit `eaae6c2`). Not merged into `dev` yet. See [Multiplayer](Multiplayer). |
+| `dev` | **Latest game, including co-op multiplayer.** Everything from the feature branches below, plus the hat rework, camera follow, hit flashes, game over / restart, and multiplayer stages 0 to 7 (merged from `multiplayer-stage7` in PR #36, merge commit `288c261`, Dec 2026). |
+| `multiplayer-stage7` | Where co-op multiplayer was built, stages 0 to 7 (last commit `eaae6c2`). Merged into `dev`, so the two branches currently hold the same code. See [Multiplayer](Multiplayer). |
 | `MovementSystem` | Early movement: horizontal movement, gravity, dashing |
 | `SlideMechanic` | Slide |
 | `TowerSystems` | Tower placement |
@@ -24,4 +24,4 @@ The feature branches are older work that has been merged into `dev`, except the 
 | Nov 1 to 2 | Player and enemy health, the Ghost enemy, climbable towers |
 | Nov 15 to 16 | Low health warning, tower health, enemy explosions, level and spawn system, game over |
 | Dec 6 | Slash attack, knockback, physics-based enemy movement, hat rework, camera follow, hit flashes, restart |
-| Dec 6 | Multiplayer stages 0 to 7 on `multiplayer-stage7` |
+| Dec 6 | Multiplayer stages 0 to 7 on `multiplayer-stage7`, then merged into `dev` (PR #36) |

@@ -21,7 +21,7 @@ Wenthill combines the movement and combat of a 2D platformer with the planning o
 | Enemies: Wasp and Ghost | Done | [Enemies](Enemies) |
 | Waves and levels 1 to 5 | Done (no win screen yet) | [Levels and Waves](Levels-and-Waves) |
 | Tower building from the shop | Done (towers are free, no attacks yet) | [Towers](Towers) |
-| Co-op multiplayer (local, Unity Relay, Steam) | Done on the `multiplayer-stage7` branch | [Multiplayer](Multiplayer) |
+| Co-op multiplayer (local, Unity Relay, Steam) | Done (on `dev`) | [Multiplayer](Multiplayer) |
 | Gold, tower upgrades, more towns | Planned | [Development Roadmap](Development-Roadmap) |
 
 ## Wiki navigation
@@ -43,7 +43,7 @@ Wenthill combines the movement and combat of a 2D platformer with the planning o
 
 ## Project status
 
-Wenthill is in active development as an independent study project. The newest gameplay lives on the `dev` branch, and co-op multiplayer lives on `multiplayer-stage7`, which is built on top of `dev`. `main` still only has the initial Unity setup. See [Branches](Branches) for details. Gameplay systems, numbers, and terminology on this wiki may change as the project evolves.
+Wenthill is in active development as an independent study project. The newest gameplay, including co-op multiplayer, lives on the `dev` branch (`multiplayer-stage7` has been merged into it, so the two are currently the same). `main` still only has the initial Unity setup. See [Branches](Branches) for details. Gameplay systems, numbers, and terminology on this wiki may change as the project evolves.
 
 ## Contributing
 

@@ -27,4 +27,4 @@ Built towers are tagged `Tower`, so enemies treat them as targets: an enemy walk
 
 ## In co-op
 
-On `multiplayer-stage7`, any player can build. Their game sends the spot to the host (`TowerNetwork.PlaceTowerRpc`), and the host places the tower for everyone so all players and all enemies see the same towers. On restart the host removes every built tower.
+In co-op, any player can build. Their game sends the spot to the host (`TowerNetwork.PlaceTowerRpc`), and the host places the tower for everyone so all players and all enemies see the same towers. On restart the host removes every built tower.

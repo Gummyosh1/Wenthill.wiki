@@ -65,7 +65,7 @@ Handled by `PlayerHealth`.
 - **Low health**: at 2 hearts or fewer, a red vignette fades in and the camera shakes once.
 - **Wasps explode** when they touch the player. Ghosts keep going.
 
-On `dev`, reaching 0 hearts ends the game. In co-op on `multiplayer-stage7`, a downed player sees a grey screen with a 5 second countdown and then respawns at their spawn point with full hearts and 1 s of protection. The game only ends when every player is down at once or the tower falls.
+In single-player, reaching 0 hearts ends the game. In co-op, a downed player sees a grey screen with a 5 second countdown and then respawns at their spawn point with full hearts and 1 s of protection. The game only ends when every player is down at once or the tower falls.
 
 ## Tower health
 

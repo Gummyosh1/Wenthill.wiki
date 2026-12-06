@@ -8,7 +8,7 @@ The game currently has one map, in **Assets/Scenes/SampleScene.unity**. Each "le
 - One-way platforms the player can jump through and drop down from.
 - The **main tower** in the middle, which enemies head for.
 - Two enemy spawn points, `LeftSpawn` and `RightSpawn`.
-- (Multiplayer branch) A `PlayerSpawnPoints` object with one child per player slot.
+- A `PlayerSpawnPoints` object with one child per player slot.
 
 ## How a wave works
 

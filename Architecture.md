@@ -10,7 +10,7 @@ How the Unity project is put together. Paths are relative to `Assets/`. The mult
 | Input | Legacy `Input` manager (`Input.GetAxisRaw`, `GetKeyDown`) |
 | UI | uGUI canvases (Scale With Screen Size, 1920x1080, match 0.5) and TextMesh Pro. The connect panel is IMGUI |
 | Physics | Rigidbody 2D |
-| Networking (multiplayer branch) | Netcode for GameObjects 2.13.3, Multiplayer Services 2.3.3 (Relay), Steamworks.NET 2025.165.0 and the community SteamNetworkingSockets transport 1.0.1, Multiplayer Play Mode 3.0.0 |
+| Networking | Netcode for GameObjects 2.13.3, Multiplayer Services 2.3.3 (Relay), Steamworks.NET 2025.165.0 and the community SteamNetworkingSockets transport 1.0.1, Multiplayer Play Mode 3.0.0 |
 
 ## Folder layout
 
@@ -36,8 +36,8 @@ Packages/
 
 | Object | Purpose |
 | --- | --- |
-| **GameManager** | Holds `LevelManager`, `DamageManager`, and on the multiplayer branch `PlayerHud`, `LevelNetwork`, `TowerNetwork` and a `NetworkObject` |
-| **Player** | The player (a prefab instance on `dev`; spawned by Netcode on the multiplayer branch). Children: `GroundCheck`, `SlideCheck`, `SlashPointLeft/Right`, `HatThrowPoint` |
+| **GameManager** | Holds `LevelManager`, `DamageManager`, `PlayerHud`, `LevelNetwork`, `TowerNetwork` and a `NetworkObject` |
+| **Player** | The player (spawned by Netcode, one per connected player). Children: `GroundCheck`, `SlideCheck`, `SlashPointLeft/Right`, `HatThrowPoint` |
 | **Main Camera** | `CameraFollow` |
 | **Environment** | Ground, one-way platforms, backgrounds |
 | **Towers / MainTower** | The main tower with `TowerHealth` and its floating `Mask` |
@@ -60,7 +60,7 @@ Packages/
 | `Attacks/HatAttack/PlayerSlashAttack` | Slash animation, side choice, hit box, damage |
 | `Attacks/HatAttack/PlayerHatAttack` | Spawns the hat (one at a time) |
 | `Attacks/HatAttack/HatProjectile` | Hat flight, terrain stop, enemy bounce, pickup, timeout |
-| `Health/PlayerHealth` | Hearts, damage, post-hit protection, hit flash, low health vignette; respawn on the multiplayer branch |
+| `Health/PlayerHealth` | Hearts, damage, post-hit protection, hit flash, low health vignette; respawn in co-op |
 
 ### Enemies
 
@@ -83,7 +83,7 @@ Packages/
 | `Shop/ShopManager` | Opens the shop on Escape |
 | `Environment/Mask/MaskFloat` | Bobs the tower Mask up and down |
 
-### Multiplayer (multiplayer-stage7 branch)
+### Multiplayer
 
 | Script | Job |
 | --- | --- |
@@ -135,5 +135,5 @@ flowchart LR
 
 - Most tuning values are private fields or `[NonSerialized]`, so they are changed in code, not the Inspector. Exceptions include the slash timing and knockback, the enemy Hit Flash Color, player colors, and `extraEnemiesPerPlayer`.
 - **Domain reload is off.** Reset static state with `[RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.SubsystemRegistration)]`.
-- On `dev`, several scripts find the player with `GameObject.Find("Player")` or compare `name == "Player"`. The multiplayer branch replaces these with `PlayerRegistry` and `PlayerChildFinder`, because there can be several players.
+- Scripts find players through `PlayerRegistry` and `PlayerChildFinder`, not `GameObject.Find("Player")` or `name == "Player"`, because there can be several players. Older code from before multiplayer used the name lookups.
 - Sprite tint multiplies the art, so hit flash colors need to be darker than the sprite to show (white looks like no change).

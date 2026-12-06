@@ -9,7 +9,7 @@
 - Waves for levels 1 to 5, with level banners
 - Tower building from the shop
 - Smooth camera follow
-- Co-op for up to 4 players over local network, Unity Relay and Steam (`multiplayer-stage7`)
+- Co-op for up to 4 players over local network, Unity Relay and Steam (merged into `dev`)
 
 ## Next up
 
@@ -17,7 +17,7 @@
 - **Ghosts in waves.** Add the Ghost to the wave spawner and mix enemy types per level.
 - **Gold.** Earn gold from enemies and spend it in the shop. Shared between players in co-op.
 - **Towers that fight.** Give built towers attacks, prices, and upgrades.
-- **Merge multiplayer** into `dev`, and bring `dev` into `main`.
+- **Bring `dev` into `main`.**
 
 ## Later
 
